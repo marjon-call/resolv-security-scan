@@ -1,0 +1,280 @@
+# Resolv Protocol - Foundry Configuration
+# One profile per contract. Deduplicated to one representative per identical contract set.
+
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+cache_path = "cache"
+
+# AaveV3TreasuryConnector (0xb3ba8216fd3d9404f178aff3359581a9ea52477c)
+[profile.contract_AaveV3TreasuryConnector_b3ba]
+src = "src/AaveV3TreasuryConnector_b3ba"
+out = "out/contract_AaveV3TreasuryConnector_b3ba"
+cache_path = "cache/contract_AaveV3TreasuryConnector_b3ba"
+solc = "0.8.25"
+optimizer = true
+optimizer_runs = 20000
+
+# AddressesWhitelist (0x2d00499079D7145163a213AB1443056ccE6B0F77)
+[profile.contract_AddressesWhitelist_2d00]
+src = "src/AddressesWhitelist_2d00"
+out = "out/contract_AddressesWhitelist_2d00"
+cache_path = "cache/contract_AddressesWhitelist_2d00"
+solc = "0.8.25"
+optimizer = true
+optimizer_runs = 20000
+
+# ChainlinkOracle (0xD9A411062120a3b8b2B60E8e156d7CD4fD846f81)
+[profile.contract_ChainlinkOracle_d9a4]
+src = "src/ChainlinkOracle_d9a4"
+out = "out/contract_ChainlinkOracle_d9a4"
+cache_path = "cache/contract_ChainlinkOracle_d9a4"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# DineroTreasuryConnector (0x9971f773f96f1223c2befa4aa4562ea5ce0af812)
+[profile.contract_DineroTreasuryConnector_9971]
+src = "src/DineroTreasuryConnector_9971"
+out = "out/contract_DineroTreasuryConnector_9971"
+cache_path = "cache/contract_DineroTreasuryConnector_9971"
+solc = "0.8.25"
+optimizer = true
+optimizer_runs = 20000
+
+# EtherFiTreasuryExtension (0x0dbD4235fdAB88a8f646dc1678306aD9A0beF998)
+[profile.contract_EtherFiTreasuryExtension_0dbd]
+src = "src/EtherFiTreasuryExtension_0dbd"
+out = "out/contract_EtherFiTreasuryExtension_0dbd"
+cache_path = "cache/contract_EtherFiTreasuryExtension_0dbd"
+solc = "0.8.29"
+optimizer = true
+optimizer_runs = 20000
+
+# ExternalRequestsCoordinator (0x36C9b5e8F039381d1Da79B94A206af8Bc076c043)
+[profile.contract_ExternalRequestsCoordinator_36c9]
+src = "src/ExternalRequestsCoordinator_36c9"
+out = "out/contract_ExternalRequestsCoordinator_36c9"
+cache_path = "cache/contract_ExternalRequestsCoordinator_36c9"
+solc = "0.8.29"
+optimizer = true
+optimizer_runs = 20000
+
+# ExternalRequestsManager (0x10f4d4EAd6Bcd4de7849898403d88528e3Dfc872)
+[profile.contract_ExternalRequestsManager_10f4]
+src = "src/ExternalRequestsManager_10f4"
+out = "out/contract_ExternalRequestsManager_10f4"
+cache_path = "cache/contract_ExternalRequestsManager_10f4"
+solc = "0.8.25"
+optimizer = true
+optimizer_runs = 20000
+
+# LidoTreasuryConnector (0xa71b614e5ace987b44255702471548df7c71e7ff)
+[profile.contract_LidoTreasuryConnector_a71b]
+src = "src/LidoTreasuryConnector_a71b"
+out = "out/contract_LidoTreasuryConnector_a71b"
+cache_path = "cache/contract_LidoTreasuryConnector_a71b"
+solc = "0.8.25"
+optimizer = true
+optimizer_runs = 20000
+
+# LidoTreasuryExtension (0x7b10c5098d8a027ffced408a42f47ae1ace5c660)
+[profile.contract_LidoTreasuryExtension_7b10]
+src = "src/LidoTreasuryExtension_7b10"
+out = "out/contract_LidoTreasuryExtension_7b10"
+cache_path = "cache/contract_LidoTreasuryExtension_7b10"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# Multicall (0xbA610D8c8c93580C19fb8800FC406227De8dF947)
+[profile.contract_Multicall_ba61]
+src = "src/Multicall_ba61"
+out = "out/contract_Multicall_ba61"
+cache_path = "cache/contract_Multicall_ba61"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# ResolvStakingCheckpoints (0x253C6e08dB15E2912Cf3aFE5a89F2a7a4d8F2784)
+[profile.contract_ResolvStakingCheckpoints_253c]
+src = "src/ResolvStakingCheckpoints_253c"
+out = "out/contract_ResolvStakingCheckpoints_253c"
+cache_path = "cache/contract_ResolvStakingCheckpoints_253c"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# ResolvStakingSilo (0x502f9F85770437d102B767D6e311A4560eC88D4f)
+[profile.contract_ResolvStakingSilo_502f]
+src = "src/ResolvStakingSilo_502f"
+out = "out/contract_ResolvStakingSilo_502f"
+cache_path = "cache/contract_ResolvStakingSilo_502f"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# ResolvStakingV2 (0xd1062547981471b821755c13cafa0f13d099705a)
+[profile.contract_ResolvStakingV2_d106]
+src = "src/ResolvStakingV2_d106"
+out = "out/contract_ResolvStakingV2_d106"
+cache_path = "cache/contract_ResolvStakingV2_d106"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 800
+
+# ResolvToken (0x5ac0551f79d10f9f2a7ce74eeffad23336060b9a)
+[profile.contract_ResolvToken_5ac0]
+src = "src/ResolvToken_5ac0"
+out = "out/contract_ResolvToken_5ac0"
+cache_path = "cache/contract_ResolvToken_5ac0"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# RewardDistributor (0x9F805FC8679e5F81a0683c3203ad48417efDAd12)
+[profile.contract_RewardDistributor_9f80]
+src = "src/RewardDistributor_9f80"
+out = "out/contract_RewardDistributor_9f80"
+cache_path = "cache/contract_RewardDistributor_9f80"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# RlpPriceAggregatorV3Interface (0x4e35e7b1e03a37e40b0f1a4ee27813fe2d474ecb)
+[profile.contract_RlpPriceAggregatorV3Interface_4e35]
+src = "src/RlpPriceAggregatorV3Interface_4e35"
+out = "out/contract_RlpPriceAggregatorV3Interface_4e35"
+cache_path = "cache/contract_RlpPriceAggregatorV3Interface_4e35"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# RlpPriceStorage (0x5e90b0a657643c08a45cbd6a06337b37c98e1aa1)
+[profile.contract_RlpPriceStorage_5e90]
+src = "src/RlpPriceStorage_5e90"
+out = "out/contract_RlpPriceStorage_5e90"
+cache_path = "cache/contract_RlpPriceStorage_5e90"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# RlpUpOnlyPriceStorage (0x40b988e4ee43351c679291b868fa35dc4caa0580)
+[profile.contract_RlpUpOnlyPriceStorage_40b9]
+src = "src/RlpUpOnlyPriceStorage_40b9"
+out = "out/contract_RlpUpOnlyPriceStorage_40b9"
+cache_path = "cache/contract_RlpUpOnlyPriceStorage_40b9"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# SimpleOFTAdapter (0x5daa068b9592781ad49235838fdd38e2d162084b)
+[profile.contract_SimpleOFTAdapter_5daa]
+src = "src/SimpleOFTAdapter_5daa"
+out = "out/contract_SimpleOFTAdapter_5daa"
+cache_path = "cache/contract_SimpleOFTAdapter_5daa"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# SimpleToken (0xef4c4bcbe105170810b6ef58a286d9ce97a1fabe)
+[profile.contract_SimpleToken_ef4c]
+src = "src/SimpleToken_ef4c"
+out = "out/contract_SimpleToken_ef4c"
+cache_path = "cache/contract_SimpleToken_ef4c"
+solc = "0.8.25"
+optimizer = true
+optimizer_runs = 20000
+
+# StUSR (0xba1600735a039e2b3bf1d1d2f1a7f80f45973da7)
+[profile.contract_StUSR_ba16]
+src = "src/StUSR_ba16"
+out = "out/contract_StUSR_ba16"
+cache_path = "cache/contract_StUSR_ba16"
+solc = "0.8.25"
+optimizer = true
+optimizer_runs = 20000
+
+# TheCounter (0xc7AB90c2Ea9271EFB31f5fA2843Eeb4B331eaFA0)
+[profile.contract_TheCounter_c7ab]
+src = "src/TheCounter_c7ab"
+out = "out/contract_TheCounter_c7ab"
+cache_path = "cache/contract_TheCounter_c7ab"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# Timelock (0x290D9544669c9c7a64F6899a0a3b28d563F6ebEe)
+[profile.contract_Timelock_290d]
+src = "src/Timelock_290d"
+out = "out/contract_Timelock_290d"
+cache_path = "cache/contract_Timelock_290d"
+solc = "0.8.25"
+optimizer = true
+optimizer_runs = 20000
+
+# Treasury (0xc657b23d01907e3af6f8678d47467b3865428691)
+[profile.contract_Treasury_c657]
+src = "src/Treasury_c657"
+out = "out/contract_Treasury_c657"
+cache_path = "cache/contract_Treasury_c657"
+solc = "0.8.25"
+optimizer = true
+optimizer_runs = 20000
+
+# TreasuryIntermediateEscrow (0x84b883f8833E7EEfd17b6A5e4e885B22F4aCFeD6)
+[profile.contract_TreasuryIntermediateEscrow_84b8]
+src = "src/TreasuryIntermediateEscrow_84b8"
+out = "out/contract_TreasuryIntermediateEscrow_84b8"
+cache_path = "cache/contract_TreasuryIntermediateEscrow_84b8"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# UsrExternalRequestsManager (0xAC85eF29192487E0a109b7f9E40C267a9ea95f2e)
+[profile.contract_UsrExternalRequestsManager_ac85]
+src = "src/UsrExternalRequestsManager_ac85"
+out = "out/contract_UsrExternalRequestsManager_ac85"
+cache_path = "cache/contract_UsrExternalRequestsManager_ac85"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# USRPriceAggregatorV3Interface (0x8a93414f88f597922a9829df5f7c94b81bc46f64)
+[profile.contract_USRPriceAggregatorV3Interface_8a93]
+src = "src/USRPriceAggregatorV3Interface_8a93"
+out = "out/contract_USRPriceAggregatorV3Interface_8a93"
+cache_path = "cache/contract_USRPriceAggregatorV3Interface_8a93"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# UsrPriceStorage (0xc16b2a7a773c23e3e9d3325c7b173ef24fc2785d)
+[profile.contract_UsrPriceStorage_c16b]
+src = "src/UsrPriceStorage_c16b"
+out = "out/contract_UsrPriceStorage_c16b"
+cache_path = "cache/contract_UsrPriceStorage_c16b"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# UsrRedemptionExtension (0x60A7B7915980ed34fDE6e239618fAdCf67897c37)
+[profile.contract_UsrRedemptionExtension_60a7]
+src = "src/UsrRedemptionExtension_60a7"
+out = "out/contract_UsrRedemptionExtension_60a7"
+cache_path = "cache/contract_UsrRedemptionExtension_60a7"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 20000
+
+# WstUSR (0x6ed5485d079d7f0cfa8e395499b3c01a6c359cc0)
+[profile.contract_WstUSR_6ed5]
+src = "src/WstUSR_6ed5"
+out = "out/contract_WstUSR_6ed5"
+cache_path = "cache/contract_WstUSR_6ed5"
+solc = "0.8.25"
+optimizer = true
+optimizer_runs = 20000
